@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Projet Ventes",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/code.py",
+            "console": "integratedTerminal",
+            "stopOnEntry": false,
+            "justMyCode": true,
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            },
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Python Debugger: Step by Step",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/code.py",
+            "console": "integratedTerminal",
+            "stopOnEntry": true,
+            "justMyCode": false
+        }
+    ]
+}

@@ -10,10 +10,6 @@ __pycache__/
 *.pyo
 *.pyd
 
-# VS Code (garder la configuration mais pas les fichiers générés)
-.vscode/
-!.vscode/launch.json
-
 # Environnement virtuel
 venv/
 env/
